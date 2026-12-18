@@ -1,0 +1,10 @@
+CAROTTE - le bar en 3D (version autonome)
+
+Mettre en ligne (gratuit, 1 minute) :
+1. Ouvrir https://app.netlify.com/drop
+2. Glisser-deposer le dossier "carotte" entier (index.html + media).
+3. Netlify donne une adresse en ligne : c'est le lien a partager.
+Le QR code de la page pointe tout seul vers l'adresse ou la page est hebergee.
+
+Ouvrir sur l'ordinateur sans internet local : double-cliquer sur index.html
+(il faut quand meme une connexion internet pour charger le moteur 3D ; le QR code est masque dans ce cas).
